@@ -1,0 +1,60 @@
+Performing C SOURCE FILE Test CMAKE_HAVE_LIBC_PTHREAD failed with the following output:
+Change Dir: /home/emb2025/test_z/build/CMakeFiles/CMakeTmp
+
+Run Build Command(s):/usr/bin/gmake -f Makefile cmTC_b8fd2/fast && /usr/bin/gmake  -f CMakeFiles/cmTC_b8fd2.dir/build.make CMakeFiles/cmTC_b8fd2.dir/build
+gmake[1]: Entering directory '/home/emb2025/test_z/build/CMakeFiles/CMakeTmp'
+Building C object CMakeFiles/cmTC_b8fd2.dir/src.c.o
+/opt/tools/loongcarsdk/bin/loongarch64-linux-gnu-gcc --sysroot=/opt/tools/loongcarsdk/loongarch64-buildroot-linux-gnu/sysroot -DCMAKE_HAVE_LIBC_PTHREAD   -o CMakeFiles/cmTC_b8fd2.dir/src.c.o -c /home/emb2025/test_z/build/CMakeFiles/CMakeTmp/src.c
+Linking C executable cmTC_b8fd2
+/usr/bin/cmake -E cmake_link_script CMakeFiles/cmTC_b8fd2.dir/link.txt --verbose=1
+/opt/tools/loongcarsdk/bin/loongarch64-linux-gnu-gcc --sysroot=/opt/tools/loongcarsdk/loongarch64-buildroot-linux-gnu/sysroot CMakeFiles/cmTC_b8fd2.dir/src.c.o -o cmTC_b8fd2 
+/opt/software/loongson-gnu-toolchain-8.3-x86_64-loongarch64-linux-gnu-rc1.6/bin/../lib/gcc/loongarch64-linux-gnu/8.3.0/../../../../loongarch64-linux-gnu/bin/ld: CMakeFiles/cmTC_b8fd2.dir/src.c.o: in function `main':
+src.c:(.text+0x5c): undefined reference to `pthread_create'
+/opt/software/loongson-gnu-toolchain-8.3-x86_64-loongarch64-linux-gnu-rc1.6/bin/../lib/gcc/loongarch64-linux-gnu/8.3.0/../../../../loongarch64-linux-gnu/bin/ld: src.c:(.text+0x68): undefined reference to `pthread_detach'
+/opt/software/loongson-gnu-toolchain-8.3-x86_64-loongarch64-linux-gnu-rc1.6/bin/../lib/gcc/loongarch64-linux-gnu/8.3.0/../../../../loongarch64-linux-gnu/bin/ld: src.c:(.text+0x74): undefined reference to `pthread_cancel'
+/opt/software/loongson-gnu-toolchain-8.3-x86_64-loongarch64-linux-gnu-rc1.6/bin/../lib/gcc/loongarch64-linux-gnu/8.3.0/../../../../loongarch64-linux-gnu/bin/ld: src.c:(.text+0x84): undefined reference to `pthread_join'
+collect2: error: ld returned 1 exit status
+gmake[1]: *** [CMakeFiles/cmTC_b8fd2.dir/build.make:99: cmTC_b8fd2] Error 1
+gmake[1]: Leaving directory '/home/emb2025/test_z/build/CMakeFiles/CMakeTmp'
+gmake: *** [Makefile:127: cmTC_b8fd2/fast] Error 2
+
+
+Source file was:
+#include <pthread.h>
+
+static void* test_func(void* data)
+{
+  return data;
+}
+
+int main(void)
+{
+  pthread_t thread;
+  pthread_create(&thread, NULL, test_func, NULL);
+  pthread_detach(thread);
+  pthread_cancel(thread);
+  pthread_join(thread, NULL);
+  pthread_atfork(NULL, NULL, NULL);
+  pthread_exit(NULL);
+
+  return 0;
+}
+
+Determining if the function pthread_create exists in the pthreads failed with the following output:
+Change Dir: /home/emb2025/test_z/build/CMakeFiles/CMakeTmp
+
+Run Build Command(s):/usr/bin/gmake -f Makefile cmTC_1d749/fast && /usr/bin/gmake  -f CMakeFiles/cmTC_1d749.dir/build.make CMakeFiles/cmTC_1d749.dir/build
+gmake[1]: Entering directory '/home/emb2025/test_z/build/CMakeFiles/CMakeTmp'
+Building C object CMakeFiles/cmTC_1d749.dir/CheckFunctionExists.c.o
+/opt/tools/loongcarsdk/bin/loongarch64-linux-gnu-gcc --sysroot=/opt/tools/loongcarsdk/loongarch64-buildroot-linux-gnu/sysroot   -DCHECK_FUNCTION_EXISTS=pthread_create -o CMakeFiles/cmTC_1d749.dir/CheckFunctionExists.c.o -c /usr/share/cmake-3.22/Modules/CheckFunctionExists.c
+Linking C executable cmTC_1d749
+/usr/bin/cmake -E cmake_link_script CMakeFiles/cmTC_1d749.dir/link.txt --verbose=1
+/opt/tools/loongcarsdk/bin/loongarch64-linux-gnu-gcc --sysroot=/opt/tools/loongcarsdk/loongarch64-buildroot-linux-gnu/sysroot  -DCHECK_FUNCTION_EXISTS=pthread_create CMakeFiles/cmTC_1d749.dir/CheckFunctionExists.c.o -o cmTC_1d749  -lpthreads 
+/opt/software/loongson-gnu-toolchain-8.3-x86_64-loongarch64-linux-gnu-rc1.6/bin/../lib/gcc/loongarch64-linux-gnu/8.3.0/../../../../loongarch64-linux-gnu/bin/ld: cannot find -lpthreads
+collect2: error: ld returned 1 exit status
+gmake[1]: *** [CMakeFiles/cmTC_1d749.dir/build.make:99: cmTC_1d749] Error 1
+gmake[1]: Leaving directory '/home/emb2025/test_z/build/CMakeFiles/CMakeTmp'
+gmake: *** [Makefile:127: cmTC_1d749/fast] Error 2
+
+
+

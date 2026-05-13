@@ -1,0 +1,41 @@
+{"device_id": "RDK-X3-NODE-01", "object": "障碍物", "confidence": 0.79, "location": [97, 629, 474, 114], "server_time": "2026-05-07 18:34:12", "ai_decision": "避障：规划绕行路径。"}
+{"device_id": "RDK-X3-NODE-01", "object": "成熟果实", "confidence": 0.96, "location": [613, 548, 67, 401], "server_time": "2026-05-07 18:34:16", "ai_decision": "启动机械臂，执行采收。"}
+{"device_id": "RDK-X3-NODE-01", "object": "成熟果实", "confidence": 0.95, "location": [277, 268, 16, 105], "server_time": "2026-05-07 18:34:21", "ai_decision": "开启机械臂，执行采摘。"}
+{"device_id": "RDK-X3-NODE-01", "object": "杂草", "confidence": 0.74, "location": [379, 474, 159, 487], "server_time": "2026-05-07 18:34:30", "ai_decision": "启动除草机器人作业。"}
+{"device_id": "RDK-X3-NODE-01", "object": "行人", "confidence": 0.96, "location": [176, 460, 170, 524], "server_time": "2026-05-07 18:34:34", "ai_decision": "提醒行人注意安全。"}
+{"device_id": "RDK-X3-NODE-01", "object": "行人", "confidence": 0.93, "location": [57, 193, 127, 182], "server_time": "2026-05-07 18:34:41", "ai_decision": "建议暂停作业，确认安全。"}
+{"device_id": "RDK-X3-NODE-01", "object": "障碍物", "confidence": 0.74, "location": [380, 171, 210, 422], "server_time": "2026-05-07 18:34:48", "ai_decision": "建议：避障转向或减速通行"}
+{"device_id": "RDK-X3-NODE-01", "object": "行人", "confidence": 0.91, "location": [629, 183, 242, 603], "server_time": "2026-05-07 18:34:52", "ai_decision": "请播放语音提醒。"}
+{"device_id": "RDK-X3-NODE-01", "object": "害虫", "confidence": 0.93, "location": [508, 229, 123, 353], "server_time": "2026-05-07 19:28:18", "ai_decision": "启动杀虫灯或喷洒药剂。"}
+{"device_id": "RDK-X3-NODE-01", "object": "杂草", "confidence": 0.77, "location": [584, 552, 581, 231], "server_time": "2026-05-07 19:28:26", "ai_decision": "建议启动除草机器人。"}
+{"device_id": "RDK-X3-NODE-01", "object": "杂草", "confidence": 0.95, "location": [207, 412, 620, 486], "server_time": "2026-05-07 19:28:30", "ai_decision": "喷施除草剂于杂草区域"}
+{"device_id": "RDK-X3-NODE-01", "object": "行人", "confidence": 0.87, "location": [174, 50, 276, 334], "server_time": "2026-05-07 19:28:33", "ai_decision": "安全提示，请远离作业区。"}
+{"device_id": "RDK-X3-NODE-01", "object": "害虫", "confidence": 0.86, "location": [602, 317, 506, 566], "server_time": "2026-05-07 19:28:38", "ai_decision": "启动超声波驱虫装置。"}
+{"device_id": "RDK-X3-NODE-01", "object": "障碍物", "confidence": 0.82, "location": [50, 372, 110, 48], "server_time": "2026-05-07 19:28:40", "ai_decision": "前方有障碍物，请避让。"}
+{"device_id": "RDK-X3-NODE-01", "object": "杂草", "confidence": 0.91, "location": [457, 499, 288, 372], "server_time": "2026-05-07 19:28:42", "ai_decision": "建议启动除草机器人。"}
+{"device_id": "RDK-X3-NODE-01", "object": "害虫", "confidence": 0.79, "location": [488, 13, 627, 519], "server_time": "2026-05-07 19:28:43", "ai_decision": "已发送指令：启动声波驱虫。"}
+{"device_id": "RDK-X3-NODE-01", "object": "成熟果实", "confidence": 0.74, "location": [37, 431, 193, 616], "server_time": "2026-05-07 19:28:50", "ai_decision": "启动采摘机器人，定位坐标。"}
+{"device_id": "RDK-X3-NODE-01", "object": "杂草", "confidence": 0.78, "location": [581, 247, 490, 351], "server_time": "2026-05-07 19:28:54", "ai_decision": "启动除草，清除杂草。"}
+{"device_id": "RDK-X3-NODE-01", "object": "障碍物", "confidence": 0.74, "location": [339, 319, 554, 229], "server_time": "2026-05-07 19:28:56", "ai_decision": "请绕行或减速避让。"}
+{"device_id": "RDK-X3-NODE-01", "object": "杂草", "confidence": 0.85, "location": [350, 300, 547, 492], "server_time": "2026-05-07 19:28:59", "ai_decision": "建议启动精准除草设备"}
+{"device_id": "RDK-X3-NODE-01", "object": "害虫", "confidence": 0.76, "location": [49, 83, 292, 536], "server_time": "2026-05-07 19:29:02", "ai_decision": "启动杀虫灯或喷洒药剂"}
+{"device_id": "RDK-X3-NODE-01", "object": "行人", "confidence": 0.91, "location": [467, 593, 125, 47], "server_time": "2026-05-07 19:29:05", "ai_decision": "报警并启动驱离装置"}
+{"object": "tractor", "confidence": 0.92, "location": [100, 150, 50, 50], "server_time": "2026-05-07 21:09:45", "ai_decision": "开启灌溉系统，喷洒区域。"}
+{"object": "tractor", "confidence": 0.92, "location": [100, 150, 50, 50], "server_time": "2026-05-07 21:09:50", "ai_decision": "拖拉机入侵，启动驱赶系统。"}
+{"object": "tractor", "confidence": 0.92, "location": [100, 150, 50, 50], "server_time": "2026-05-07 21:09:55", "ai_decision": "启动拖拉机，执行作业。"}
+{"object": "tractor", "confidence": 0.92, "location": [100, 150, 50, 50], "server_time": "2026-05-07 21:10:00", "ai_decision": "建议：开启灌溉系统并施肥。"}
+{"object": "tractor", "confidence": 0.92, "location": [100, 150, 50, 50], "server_time": "2026-05-07 21:10:05", "ai_decision": "检测到拖拉机，请导航至作业区。"}
+{"object": "tractor", "confidence": 0.92, "location": [100, 150, 50, 50], "server_time": "2026-05-07 21:10:10", "ai_decision": "启动拖拉机，暂停灌溉。"}
+{"object": "tractor", "confidence": 0.92, "location": [100, 150, 50, 50], "server_time": "2026-05-07 21:10:15", "ai_decision": "启动拖拉机，执行耕作任务。"}
+{"object": "tractor", "confidence": 0.92, "location": [100, 150, 50, 50], "server_time": "2026-05-07 21:10:20", "ai_decision": "关闭灌溉，确保安全通行。"}
+{"object": "tractor", "confidence": 0.92, "location": [100, 150, 50, 50], "server_time": "2026-05-09 11:38:30", "ai_decision": "启动拖拉机的自动作业。"}
+{"object": "tractor", "confidence": 0.92, "location": [100, 150, 50, 50], "server_time": "2026-05-09 11:38:35", "ai_decision": "请启动田间拖拉机作业。"}
+{"object": "tractor", "confidence": 0.92, "location": [100, 150, 50, 50], "server_time": "2026-05-09 11:38:40", "ai_decision": "启动智能拖拉机作业。"}
+{"object": "tractor", "confidence": 0.92, "location": [100, 150, 50, 50], "server_time": "2026-05-09 11:38:45", "ai_decision": "启动拖拉机，前往3号田。"}
+{"object": "tractor", "confidence": 0.92, "location": [100, 150, 50, 50], "server_time": "2026-05-09 11:38:50", "ai_decision": "启动拖拉机，执行智能作业。"}
+{"object": "tractor", "confidence": 0.92, "location": [100, 150, 50, 50], "server_time": "2026-05-09 11:38:55", "ai_decision": "建议拖拉机暂停作业。"}
+{"object": "tractor", "confidence": 0.92, "location": [100, 150, 50, 50], "server_time": "2026-05-09 11:39:00", "ai_decision": "启动农机，自动导航作业。"}
+{"object": "tractor", "confidence": 0.92, "location": [100, 150, 50, 50], "server_time": "2026-05-09 11:39:05", "ai_decision": "启动拖拉机自动驾驶模式"}
+{"object": "tractor", "confidence": 0.92, "location": [100, 150, 50, 50], "server_time": "2026-05-09 11:39:10", "ai_decision": "启动拖拉机，前往作业区。"}
+{"object": "tractor", "confidence": 0.92, "location": [100, 150, 50, 50], "server_time": "2026-05-09 11:39:15", "ai_decision": "启动拖拉机，开始农田作业。"}
+{"object": "tractor", "confidence": 0.92, "location": [100, 150, 50, 50], "server_time": "2026-05-09 11:39:20", "ai_decision": "启动拖拉机，开始作业。"}
